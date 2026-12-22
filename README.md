@@ -180,7 +180,14 @@ Various small test sets (such as "Fast Web View/Linearization", "PDF Page Elemen
 ## Ground-truthed data sets for PDF table recognition
 - http://www.tamirhassan.com/html/dataset.html
 
-Two ground-truthed datasets of natively-digital PDF documents containing tables. These documents have been collected systematically from the European Union and US Government websites.
+Two ground-truthed datasets of natively digital PDF documents containing tables. These documents have been collected systematically from the European Union and US Government websites.
+
+# ZUGFeRD e-invoice datasets
+
+- https://github.com/ZUGFeRD/corpus
+- https://huggingface.co/datasets/Dasta-GmbH/e-invoice-consistency-100
+
+ZUGFeRD is the German/Franco e-invoicing standard built on PDF/A-3b and PDF/A-4 containing embedded XML (CII, UBL) payloads. The HuggingFace dataset contains 100 synthetic hybrid ZUGFeRD PDFs as PDF/A-3b, their exact embedded CII XML files, the expected values for both representations, and field-level outcomes.
 
 
 ## PDF-Haul duplicate page detection corpus
